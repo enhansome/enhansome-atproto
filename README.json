@@ -68,13 +68,13 @@
             "description": "Create, adapt, schedule, and track social posts. Open-source, hosted or self-hosted.",
             "homepage": "https://openpo.st",
             "id": 1187916096,
-            "language": "TypeScript",
+            "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T12:29:04Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T17:54:32Z",
+            "open_issues": 3,
             "owner": "getopenpost",
             "repo": "openpost",
-            "stars": 975,
+            "stars": 987,
             "topics": [
               "automation",
               "content-creation",
@@ -162,11 +162,11 @@
             "id": 439447708,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T14:16:50Z",
-            "open_issues": 797,
+            "last_commit": "2026-11-29T11:35:27Z",
+            "open_issues": 801,
             "owner": "bluesky-social",
             "repo": "atproto",
-            "stars": 9736,
+            "stars": 9737,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:36.878Z"
@@ -480,7 +480,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T14:25:47.603Z",
+    "last_updated": "2026-11-29T14:28:03.157Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AT Protocol resources",
