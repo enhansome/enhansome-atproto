@@ -70,11 +70,11 @@
             "id": 1187916096,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-12-01T15:30:10Z",
-            "open_issues": 6,
+            "last_commit": "2026-12-02T19:47:20Z",
+            "open_issues": 4,
             "owner": "getopenpost",
             "repo": "openpost",
-            "stars": 1015,
+            "stars": 1025,
             "topics": [
               "automation",
               "content-creation",
@@ -159,11 +159,11 @@
             "id": 439447708,
             "language": "TypeScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-12-01T23:54:45Z",
+            "last_commit": "2026-12-03T01:12:05Z",
             "open_issues": 802,
             "owner": "bluesky-social",
             "repo": "atproto",
-            "stars": 9741,
+            "stars": 9750,
             "topics": []
           },
           "first_seen": "2026-08-28T17:36:36.878Z"
@@ -204,8 +204,8 @@
             "id": 889412273,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:04:23Z",
-            "open_issues": 25,
+            "last_commit": "2026-12-03T02:56:57Z",
+            "open_issues": 26,
             "owner": "nperez0111",
             "repo": "bookhive",
             "stars": 177,
@@ -477,7 +477,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:08:59.199Z",
+    "last_updated": "2026-12-03T05:25:58.427Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AT Protocol resources",
